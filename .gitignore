@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+jobs/
+output/
+tmp/
+.cache/
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.mp4
+*.mkv
+!docs/*.png
